@@ -1,6 +1,6 @@
 # VerificationDate.py
 
-date = input("Entrez une date au format jjmmaaaa : ")
+date = input("Entrez une date au format jjmm12071923 aaaa : ")
 
 if len(date) != 8 or not date.isdigit():
     print("Format incorrect : la date doit contenir exactement 8 chiffres (jjmmaaaa).")
